@@ -1,0 +1,59 @@
+{
+  "frame": {
+    "pageTitle": "{cafe} · Coffee guide",
+    "back": "Back",
+    "table": "Table {table}",
+    "trail": "Your choices so far",
+    "language": "Language"
+  },
+  "welcome": {
+    "greeting": "Welcome to {cafe}",
+    "question": "What would you like?",
+    "helper": "A few quick questions, one tap each. Every word on the menu is explained on the way.",
+    "drink": {
+      "label": "A drink",
+      "description": "Coffee, tea, specials and juice"
+    },
+    "menu": {
+      "label": "Full menu",
+      "description": { "one": "{count} drink on one page", "other": "All {count} drinks on one page" }
+    },
+    "footer": "No app, no account · Prices from the {cafe} menu"
+  },
+  "guide": {
+    "drinkCount": { "one": "{count} drink", "other": "{count} drinks" }
+  },
+  "drink": {
+    "tastesLike": "Tastes like",
+    "tapAWord": "Tap a word",
+    "goodToKnow": "Good to know",
+    "processQuestion": "What does “{process}” mean?",
+    "insideQuestion": "What’s inside?",
+    "insideUnknown": "The menu does not list the full recipe. Ask the barista about preparation and milk options.",
+    "notIngredients": "Flavour notes are not ingredients. Check allergens with staff.",
+    "volume": "{volume} ml",
+    "choose": "I’ll have this"
+  },
+  "price": {
+    "unknown": "Ask the barista"
+  },
+  "order": {
+    "title": "Your order",
+    "helper": "Show this screen to your barista.",
+    "sentence": "I’d like {item}, please.",
+    "messageLabel": "Order message",
+    "messageWithTable": "Table {table} · {name}",
+    "copy": "Copy",
+    "copied": "Copied",
+    "notSent": "Nothing is sent to the café yet. Your barista takes the order as usual.",
+    "another": "Choose another drink"
+  },
+  "menu": {
+    "title": "The full menu",
+    "helper": "Every drink, grouped the same way as the guide."
+  },
+  "missing": {
+    "message": "We couldn’t find that page.",
+    "start": "Start again"
+  }
+}

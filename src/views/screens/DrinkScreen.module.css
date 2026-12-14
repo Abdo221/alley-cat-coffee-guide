@@ -1,0 +1,41 @@
+.drink {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  background: var(--tone-tint);
+  border-radius: var(--radius-large);
+}
+
+.meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tone-ink);
+}
+
+.tipRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.tip {
+  font-size: 14.5px;
+  line-height: 1.45;
+  color: var(--color-ink-soft);
+}
+
+.price {
+  margin-inline-start: auto;
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}

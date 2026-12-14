@@ -1,0 +1,33 @@
+/* The "Tasting Notes" design: warm paper, ink, Alley Cat green, one accent per flavour family. */
+:root {
+  --color-ground: #fbf8f3;
+  --color-surface: #ffffff;
+  --color-border: #e9e2d6;
+  --color-border-strong: #c9c1b4;
+  --color-ink: #1f1b17;
+  --color-ink-soft: #4d463f;
+  --color-ink-muted: #5e564e;
+  --color-chip: #f1ece4;
+  --color-brand: #2e4a33;
+  --color-brand-tint: #e4ebe1;
+  --color-brand-ink: #22382a;
+  --color-on-brand: #ffffff;
+  --color-on-brand-soft: #d7e2d3;
+  --color-focus: #738b6a;
+
+  /* The neutral accent; [data-tone] in tones.css overrides it. */
+  --tone-tint: var(--color-chip);
+  --tone-ink: var(--color-ink-muted);
+  --tone-strong: var(--color-brand);
+
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+
+  --radius-small: 12px;
+  --radius-card: 20px;
+  --radius-large: 24px;
+  --radius-pill: 999px;
+
+  --page-width: 430px;
+  --touch: 44px;
+}

@@ -1,0 +1,36 @@
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.eyebrow {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-ink-muted);
+}
+
+.title,
+.large {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.07;
+  letter-spacing: -0.02em;
+}
+
+.large {
+  font-size: 40px;
+  line-height: 1.05;
+}
+
+.title:focus,
+.large:focus {
+  outline: none;
+}
+
+.helper {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--color-ink-muted);
+}

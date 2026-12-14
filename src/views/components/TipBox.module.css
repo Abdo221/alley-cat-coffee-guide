@@ -1,0 +1,21 @@
+.tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--color-brand-tint);
+  color: var(--color-brand-ink);
+  border-radius: 16px;
+  padding: 14px 16px;
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--color-brand);
+}
+
+.lead {
+  font-weight: 600;
+}

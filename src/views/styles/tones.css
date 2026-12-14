@@ -1,0 +1,12 @@
+/*
+ * Colour accents named by "tone" in the menu data. Each sets a tint (backgrounds),
+ * an ink (text on that tint) and a strong colour (selected states).
+ * A tone the data names but this file lacks simply shows the neutral accent.
+ */
+[data-tone='nutty'] { --tone-tint: #f1e3d6; --tone-ink: #6e4426; --tone-strong: #8b5a35; }
+[data-tone='fruity'] { --tone-tint: #fbe1da; --tone-ink: #8f2f1e; --tone-strong: #c2462f; }
+[data-tone='sweet'] { --tone-tint: #ece3f5; --tone-ink: #5a3e80; --tone-strong: #6e4e99; }
+[data-tone='milk'] { --tone-tint: #f3ebdd; --tone-ink: #6f5230; --tone-strong: #7e5c36; }
+[data-tone='tonic'] { --tone-tint: #e7f0d2; --tone-ink: #4f6720; --tone-strong: #5f7a25; }
+[data-tone='tea'] { --tone-tint: #e3edd9; --tone-ink: #3f6326; --tone-strong: #4e7a2e; }
+[data-tone='soft'] { --tone-tint: #e1eef0; --tone-ink: #25596a; --tone-strong: #2f6e7e; }

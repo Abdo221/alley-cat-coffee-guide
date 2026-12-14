@@ -1,0 +1,11 @@
+{
+  "cafeName": "Alley Cat",
+  "currency": "EUR",
+  "defaultLanguage": "en",
+  "languages": [
+    { "code": "en", "label": "English", "locale": "en-NL", "direction": "ltr" }
+  ],
+  "dataBaseUrl": "./data",
+  "tableQueryParam": "table",
+  "languageQueryParam": "lang"
+}

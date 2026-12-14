@@ -1,0 +1,62 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+.card:hover {
+  border-color: var(--tone-strong);
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.name {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-brand);
+  white-space: nowrap;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.process,
+.note {
+  border-radius: var(--radius-pill);
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+.process {
+  background: var(--color-chip);
+  color: var(--color-ink-muted);
+  font-weight: 500;
+}
+
+.note {
+  background: var(--tone-tint);
+  color: var(--tone-ink);
+  font-weight: 600;
+}
+
+.summary {
+  font-size: 14px;
+  color: var(--color-ink-muted);
+}

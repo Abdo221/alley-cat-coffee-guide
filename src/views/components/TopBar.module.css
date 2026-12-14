@@ -1,0 +1,44 @@
+.bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-areas: 'back wordmark table';
+  align-items: center;
+  min-height: var(--touch);
+}
+
+.back {
+  grid-area: back;
+  justify-self: start;
+  width: var(--touch);
+  height: var(--touch);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: grid;
+  place-items: center;
+}
+
+:global([dir='rtl']) .back svg {
+  transform: scaleX(-1);
+}
+
+.wordmark {
+  grid-area: wordmark;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.table {
+  grid-area: table;
+  justify-self: end;
+  background: var(--color-brand-tint);
+  color: var(--color-brand);
+  border-radius: var(--radius-pill);
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
