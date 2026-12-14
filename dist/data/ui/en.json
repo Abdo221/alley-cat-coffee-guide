@@ -1,0 +1,72 @@
+{
+  "frame": {
+    "pageTitle": "{cafe} · Menu guide",
+    "back": "Back",
+    "table": "Table {table}",
+    "trail": "Your choices so far",
+    "language": "Language"
+  },
+  "welcome": {
+    "greeting": "Welcome to {cafe}",
+    "question": "What would you like?",
+    "helper": "A few quick questions, one tap each, with hints along the way.",
+    "drink": {
+      "label": "Guide me",
+      "description": "A few questions to find what suits you"
+    },
+    "menu": {
+      "label": "Full menu",
+      "description": {
+        "one": "{count} item on one page",
+        "other": "All {count} items on one page"
+      }
+    },
+    "footer": "No app, no account · From the {cafe} menu",
+    "otherMenus": "See other menus"
+  },
+  "picker": {
+    "pageTitle": "Menu guide",
+    "title": "Which menu would you like to see?",
+    "helper": "Choose a café. A few quick questions then help you find something on its menu.",
+    "notFound": "We couldn’t find that menu. Choose one below."
+  },
+  "guide": {
+    "drinkCount": {
+      "one": "{count} item",
+      "other": "{count} items"
+    }
+  },
+  "drink": {
+    "tastesLike": "Tastes like",
+    "tapAWord": "Tap a word",
+    "goodToKnow": "Good to know",
+    "processQuestion": "What does “{process}” mean?",
+    "insideQuestion": "What’s inside?",
+    "insideUnknown": "The menu does not list what is in it. Ask staff about ingredients and allergens.",
+    "notIngredients": "Flavour notes are not ingredients. Check allergens with staff.",
+    "volume": "{volume} ml",
+    "choose": "I’ll have this"
+  },
+  "price": {
+    "unknown": "Ask staff"
+  },
+  "order": {
+    "title": "Your order",
+    "helper": "Show this screen when you order.",
+    "sentence": "I’d like {item}, please.",
+    "messageLabel": "Order message",
+    "messageWithTable": "Table {table} · {name}",
+    "copy": "Copy",
+    "copied": "Copied",
+    "notSent": "Nothing is sent to the café yet. Order at the counter as usual.",
+    "another": "Choose something else"
+  },
+  "menu": {
+    "title": "The full menu",
+    "helper": "Everything on the menu, grouped the same way as the guide."
+  },
+  "missing": {
+    "message": "We couldn’t find that page.",
+    "start": "Start again"
+  }
+}

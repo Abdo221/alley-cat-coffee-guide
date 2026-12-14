@@ -1,0 +1,351 @@
+{
+  "drinks": [
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "kind": "espresso",
+      "tags": [
+        "coffee",
+        "espresso"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "doppio",
+      "name": "Doppio",
+      "kind": "espresso",
+      "tags": [
+        "coffee",
+        "espresso"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "kind": "espresso",
+      "tags": [
+        "coffee",
+        "espresso"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "lungo",
+      "name": "Lungo",
+      "kind": "espresso",
+      "tags": [
+        "coffee",
+        "espresso"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "kind": "milk",
+      "tags": [
+        "coffee",
+        "milk"
+      ],
+      "notes": [],
+      "tone": "milk"
+    },
+    {
+      "id": "flat-white",
+      "name": "Flat White",
+      "kind": "milk",
+      "tags": [
+        "coffee",
+        "milk"
+      ],
+      "notes": [],
+      "tone": "milk"
+    },
+    {
+      "id": "latte",
+      "name": "Latte",
+      "kind": "milk",
+      "tags": [
+        "coffee",
+        "milk"
+      ],
+      "notes": [],
+      "tone": "milk"
+    },
+    {
+      "id": "cortado",
+      "name": "Cortado",
+      "kind": "milk",
+      "tags": [
+        "coffee",
+        "milk"
+      ],
+      "notes": [],
+      "tone": "milk"
+    },
+    {
+      "id": "espresso-macchiato",
+      "name": "Espresso Macchiato",
+      "kind": "milk",
+      "tags": [
+        "coffee",
+        "milk"
+      ],
+      "notes": [],
+      "tone": "milk"
+    },
+    {
+      "id": "mochaccino",
+      "name": "Mochaccino",
+      "kind": "milk",
+      "tags": [
+        "coffee",
+        "milk"
+      ],
+      "notes": [],
+      "tone": "milk"
+    },
+    {
+      "id": "batch-brew",
+      "name": "Batch Brew",
+      "kind": "filter",
+      "tags": [
+        "coffee",
+        "filter"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "pour-over",
+      "name": "Pour Over",
+      "kind": "filter",
+      "tags": [
+        "coffee",
+        "filter"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "flight",
+      "name": "Flight of Coffee",
+      "kind": "filter",
+      "tags": [
+        "coffee",
+        "filter"
+      ],
+      "notes": [],
+      "tone": "roast"
+    },
+    {
+      "id": "fresh-leaf-tea",
+      "name": "Fresh Leaf Tea",
+      "kind": "tea",
+      "tags": [
+        "not-coffee"
+      ],
+      "notes": [],
+      "tone": "leaf"
+    },
+    {
+      "id": "matcha",
+      "name": "Matcha",
+      "kind": "tea",
+      "tags": [
+        "not-coffee"
+      ],
+      "notes": [],
+      "tone": "leaf"
+    },
+    {
+      "id": "chai",
+      "name": "Chai",
+      "kind": "tea",
+      "tags": [
+        "not-coffee"
+      ],
+      "notes": [],
+      "tone": "leaf"
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot Chocolate",
+      "kind": "cacao",
+      "tags": [
+        "not-coffee"
+      ],
+      "notes": [],
+      "tone": "sweet"
+    },
+    {
+      "id": "barista-cacao",
+      "name": "Barista Cacao",
+      "kind": "cacao",
+      "tags": [
+        "not-coffee"
+      ],
+      "notes": [],
+      "tone": "sweet"
+    },
+    {
+      "id": "soft-drinks",
+      "name": "Soft Drinks",
+      "kind": "cold",
+      "tags": [
+        "cold"
+      ],
+      "notes": [],
+      "tone": "cool"
+    },
+    {
+      "id": "homemade-lemonade",
+      "name": "Homemade Lemonade",
+      "kind": "cold",
+      "tags": [
+        "cold"
+      ],
+      "notes": [],
+      "tone": "cool"
+    },
+    {
+      "id": "homemade-iced-tea",
+      "name": "Homemade Iced Tea",
+      "kind": "cold",
+      "tags": [
+        "cold"
+      ],
+      "notes": [],
+      "tone": "cool"
+    },
+    {
+      "id": "pre-ride-shake",
+      "name": "Pre Ride Pump Up Shake",
+      "kind": "shake",
+      "tags": [
+        "cold"
+      ],
+      "notes": [],
+      "tone": "cool"
+    },
+    {
+      "id": "post-ride-shake",
+      "name": "Post Ride Recovery Shake",
+      "kind": "shake",
+      "tags": [
+        "cold"
+      ],
+      "notes": [],
+      "tone": "cool"
+    },
+    {
+      "id": "cookies",
+      "name": "Cookies",
+      "kind": "pastry",
+      "tags": [
+        "food",
+        "pastries"
+      ],
+      "notes": [],
+      "tone": "sweet"
+    },
+    {
+      "id": "cakes",
+      "name": "Cakes",
+      "kind": "pastry",
+      "tags": [
+        "food",
+        "pastries"
+      ],
+      "notes": [],
+      "tone": "sweet"
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant",
+      "kind": "breakfast",
+      "tags": [
+        "food",
+        "breakfast"
+      ],
+      "notes": [],
+      "tone": "food"
+    },
+    {
+      "id": "yoghurt-granola",
+      "name": "Yoghurt & Granola",
+      "kind": "breakfast",
+      "tags": [
+        "food",
+        "breakfast"
+      ],
+      "notes": [],
+      "tone": "food"
+    },
+    {
+      "id": "pita-hummus",
+      "name": "Pita & Hummus",
+      "kind": "lunch",
+      "tags": [
+        "food",
+        "lunch",
+        "no-meat"
+      ],
+      "notes": [],
+      "tone": "leaf"
+    },
+    {
+      "id": "sandwich-tomato-cheese",
+      "name": "Sandwich Tomato & Old Cheese",
+      "kind": "sandwich",
+      "tags": [
+        "food",
+        "lunch",
+        "no-meat"
+      ],
+      "notes": [],
+      "tone": "leaf"
+    },
+    {
+      "id": "sandwich-hummus-veggies",
+      "name": "Sandwich Hummus & Veggies",
+      "kind": "sandwich",
+      "tags": [
+        "food",
+        "lunch",
+        "no-meat"
+      ],
+      "notes": [],
+      "tone": "leaf"
+    },
+    {
+      "id": "sandwich-serrano",
+      "name": "Sandwich Serrano Ham",
+      "kind": "sandwich",
+      "tags": [
+        "food",
+        "lunch",
+        "meat"
+      ],
+      "notes": [],
+      "tone": "food"
+    },
+    {
+      "id": "sandwich-sweet",
+      "name": "Sandwich Peanut Butter / Choco & Banana",
+      "kind": "sandwich",
+      "tags": [
+        "food",
+        "lunch",
+        "sweet-lunch"
+      ],
+      "notes": [],
+      "tone": "sweet"
+    }
+  ]
+}

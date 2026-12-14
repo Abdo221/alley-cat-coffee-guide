@@ -1,0 +1,276 @@
+{
+  "nodes": {
+    "start": {
+      "question": "What would you like?",
+      "tip": {
+        "lead": "Looking for something seasonal?",
+        "text": "The seasonal drinks are listed at the bar."
+      }
+    },
+    "coffee": {
+      "question": "How do you like your coffee?",
+      "helper": "Single-origin coffees from specialty roasters. Ask at the bar what’s on today.",
+      "tip": {
+        "lead": "Decaf, iced or an extra shot?",
+        "text": "All three are on the menu. Just ask when you order."
+      }
+    },
+    "food": {
+      "question": "What are you hungry for?",
+      "note": "The café bakes its own pastries and granola, and makes its own hummus and jam."
+    },
+    "lunch": {
+      "question": "What kind of filling?",
+      "helper": "Sandwiches come on fresh Turkish bread from a local bakery."
+    }
+  },
+  "options": {
+    "coffee": {
+      "label": "Coffee",
+      "description": "Espresso · with milk · filter"
+    },
+    "not-coffee": {
+      "label": "Not coffee",
+      "description": "Tea · matcha · chai · chocolate"
+    },
+    "cold": {
+      "label": "Cold drinks",
+      "description": "Lemonade · iced tea · shakes"
+    },
+    "food": {
+      "label": "Food",
+      "description": "Pastries · breakfast · lunch"
+    },
+    "espresso": {
+      "label": "Espresso",
+      "description": "Short and strong, or longer with water",
+      "listTip": {
+        "lead": "Want it stronger?",
+        "text": "Ask for an extra shot."
+      }
+    },
+    "milk": {
+      "label": "With milk",
+      "description": "Cappuccino, flat white, latte and more",
+      "listTip": {
+        "lead": "No dairy?",
+        "text": "Oat milk is on the menu. Ask for oat."
+      }
+    },
+    "filter": {
+      "label": "Filter",
+      "description": "Lighter and clearer, brewed slowly",
+      "listTip": {
+        "lead": "Can’t decide?",
+        "text": "The flight lets you taste three filter coffees."
+      }
+    },
+    "pastries": {
+      "label": "Pastries",
+      "description": "Homemade cookies and cakes",
+      "listHelper": "Homemade, and mostly vegan, says the café. Ask which ones."
+    },
+    "breakfast": {
+      "label": "Breakfast",
+      "description": "Croissant · yoghurt and granola"
+    },
+    "lunch": {
+      "label": "Lunch",
+      "description": "Sandwiches and pita"
+    },
+    "no-meat": {
+      "label": "Without meat",
+      "description": "Cheese, hummus or vegetables"
+    },
+    "meat": {
+      "label": "With meat",
+      "description": "Serrano ham"
+    },
+    "sweet-lunch": {
+      "label": "Something sweet",
+      "description": "Peanut butter or chocolate, with banana"
+    }
+  },
+  "kinds": {
+    "espresso": {
+      "label": "Espresso",
+      "inside": "Coffee and water."
+    },
+    "milk": {
+      "label": "Espresso with milk",
+      "inside": "Espresso and milk: farm fresh or oat."
+    },
+    "filter": {
+      "label": "Filter coffee",
+      "inside": "Coffee and water."
+    },
+    "tea": {
+      "label": "Tea"
+    },
+    "cacao": {
+      "label": "Chocolate"
+    },
+    "cold": {
+      "label": "Cold drink"
+    },
+    "shake": {
+      "label": "Shake"
+    },
+    "pastry": {
+      "label": "Pastry"
+    },
+    "breakfast": {
+      "label": "Breakfast"
+    },
+    "lunch": {
+      "label": "Lunch"
+    },
+    "sandwich": {
+      "label": "Sandwich",
+      "inside": "On fresh Turkish bread from a local bakery, with the filling in its name."
+    }
+  },
+  "drinks": {
+    "espresso": {
+      "summary": "A single short shot of coffee",
+      "orderPhrase": "an espresso"
+    },
+    "doppio": {
+      "summary": "A double espresso",
+      "orderPhrase": "a doppio"
+    },
+    "americano": {
+      "summary": "Espresso topped up with hot water",
+      "orderPhrase": "an americano"
+    },
+    "lungo": {
+      "summary": "An espresso pulled longer, with more water",
+      "orderPhrase": "a lungo"
+    },
+    "cappuccino": {
+      "summary": "Espresso with steamed milk and foam",
+      "orderPhrase": "a cappuccino"
+    },
+    "flat-white": {
+      "summary": "Espresso with a thin layer of steamed milk",
+      "orderPhrase": "a flat white"
+    },
+    "latte": {
+      "summary": "Espresso with plenty of steamed milk",
+      "orderPhrase": "a latte"
+    },
+    "cortado": {
+      "summary": "Espresso cut with a little warm milk",
+      "orderPhrase": "a cortado"
+    },
+    "espresso-macchiato": {
+      "summary": "Espresso with a spot of milk foam",
+      "orderPhrase": "an espresso macchiato"
+    },
+    "mochaccino": {
+      "summary": "Espresso, chocolate and steamed milk",
+      "orderPhrase": "a mochaccino"
+    },
+    "batch-brew": {
+      "summary": "Filter coffee brewed in a batch",
+      "orderPhrase": "a batch brew"
+    },
+    "pour-over": {
+      "summary": "Filter coffee brewed by hand, one cup at a time",
+      "orderPhrase": "a pour over"
+    },
+    "flight": {
+      "summary": "A tasting of three filter coffees",
+      "orderPhrase": "a flight of coffee",
+      "tip": "Can’t choose? Taste three side by side."
+    },
+    "fresh-leaf-tea": {
+      "summary": "Tea brewed from loose leaves",
+      "orderPhrase": "a fresh leaf tea",
+      "tip": "The menu also lists a pot. Ask at the bar."
+    },
+    "matcha": {
+      "summary": "Powdered green tea",
+      "orderPhrase": "a matcha"
+    },
+    "chai": {
+      "summary": "Spiced tea",
+      "orderPhrase": "a chai"
+    },
+    "hot-chocolate": {
+      "summary": "A warm chocolate drink",
+      "orderPhrase": "a hot chocolate"
+    },
+    "barista-cacao": {
+      "summary": "A cacao drink made at the bar",
+      "orderPhrase": "a barista cacao"
+    },
+    "soft-drinks": {
+      "summary": "Ask at the bar which ones are in",
+      "orderPhrase": "a soft drink"
+    },
+    "homemade-lemonade": {
+      "summary": "Lemonade made in-house",
+      "orderPhrase": "a homemade lemonade"
+    },
+    "homemade-iced-tea": {
+      "summary": "Iced tea made in-house",
+      "orderPhrase": "a homemade iced tea"
+    },
+    "pre-ride-shake": {
+      "summary": "A shake for before the ride",
+      "orderPhrase": "a pre ride pump up shake"
+    },
+    "post-ride-shake": {
+      "summary": "A shake for after the ride",
+      "orderPhrase": "a post ride recovery shake"
+    },
+    "cookies": {
+      "summary": "Homemade cookies",
+      "orderPhrase": "a cookie"
+    },
+    "cakes": {
+      "summary": "Homemade cakes",
+      "orderPhrase": "a slice of cake",
+      "tip": "Ask what’s on the counter today."
+    },
+    "croissant": {
+      "summary": "A croissant",
+      "orderPhrase": "a croissant",
+      "tip": "Jam is on the menu too. The café makes its own."
+    },
+    "yoghurt-granola": {
+      "summary": "Yoghurt with the café’s own granola",
+      "orderPhrase": "the yoghurt and granola"
+    },
+    "pita-hummus": {
+      "summary": "Pita with the café’s own hummus",
+      "orderPhrase": "the pita and hummus"
+    },
+    "sandwich-tomato-cheese": {
+      "summary": "Tomato and old cheese",
+      "orderPhrase": "the tomato and old cheese sandwich"
+    },
+    "sandwich-hummus-veggies": {
+      "summary": "Hummus and vegetables",
+      "orderPhrase": "the hummus and veggies sandwich"
+    },
+    "sandwich-serrano": {
+      "summary": "Serrano ham",
+      "orderPhrase": "the Serrano ham sandwich"
+    },
+    "sandwich-sweet": {
+      "summary": "Peanut butter or chocolate, with banana",
+      "orderPhrase": "the peanut butter or choco and banana sandwich"
+    }
+  },
+  "glossary": {},
+  "ui": {
+    "welcome": {
+      "drink": {
+        "label": "Guide me",
+        "description": "Coffee, tea, cold drinks and food"
+      }
+    }
+  }
+}

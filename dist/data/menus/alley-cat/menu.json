@@ -1,0 +1,25 @@
+{
+  "currency": "EUR",
+  "languages": ["en"],
+  "defaultLanguage": "en",
+  "guideIcon": "cup",
+  "theme": {
+    "brand": {
+      "base": "#2e4a33",
+      "tint": "#e4ebe1",
+      "ink": "#22382a",
+      "onBase": "#ffffff",
+      "onBaseSoft": "#d7e2d3",
+      "focus": "#738b6a"
+    },
+    "tones": {
+      "nutty": { "tint": "#f1e3d6", "ink": "#6e4426", "strong": "#8b5a35" },
+      "fruity": { "tint": "#fbe1da", "ink": "#8f2f1e", "strong": "#c2462f" },
+      "sweet": { "tint": "#ece3f5", "ink": "#5a3e80", "strong": "#6e4e99" },
+      "milk": { "tint": "#f3ebdd", "ink": "#6f5230", "strong": "#7e5c36" },
+      "tonic": { "tint": "#e7f0d2", "ink": "#4f6720", "strong": "#5f7a25" },
+      "tea": { "tint": "#e3edd9", "ink": "#3f6326", "strong": "#4e7a2e" },
+      "soft": { "tint": "#e1eef0", "ink": "#25596a", "strong": "#2f6e7e" }
+    }
+  }
+}

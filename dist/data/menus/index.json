@@ -1,0 +1,6 @@
+{
+  "menus": [
+    { "id": "alley-cat", "name": "Alley Cat", "place": "Maastricht" },
+    { "id": "fixed-gear", "name": "Fixed Gear", "place": "Maastricht" }
+  ]
+}

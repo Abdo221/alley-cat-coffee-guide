@@ -1,0 +1,93 @@
+{
+  "firstNodeId": "start",
+  "nodes": [
+    {
+      "id": "start",
+      "options": [
+        {
+          "id": "coffee",
+          "icon": "cup",
+          "tone": "roast",
+          "nextNodeId": "coffee"
+        },
+        {
+          "id": "not-coffee",
+          "icon": "leaf",
+          "tone": "leaf"
+        },
+        {
+          "id": "cold",
+          "icon": "iced",
+          "tone": "cool"
+        },
+        {
+          "id": "food",
+          "icon": "fork",
+          "tone": "food",
+          "nextNodeId": "food"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "options": [
+        {
+          "id": "espresso",
+          "icon": "espresso-cup",
+          "tone": "roast"
+        },
+        {
+          "id": "milk",
+          "icon": "milk-coffee",
+          "tone": "milk"
+        },
+        {
+          "id": "filter",
+          "icon": "filter-cup",
+          "tone": "roast"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "options": [
+        {
+          "id": "pastries",
+          "icon": "cookie",
+          "tone": "sweet"
+        },
+        {
+          "id": "breakfast",
+          "icon": "bowl",
+          "tone": "food"
+        },
+        {
+          "id": "lunch",
+          "icon": "sandwich",
+          "tone": "food",
+          "nextNodeId": "lunch"
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "options": [
+        {
+          "id": "no-meat",
+          "icon": "leaf",
+          "tone": "leaf"
+        },
+        {
+          "id": "meat",
+          "icon": "sandwich",
+          "tone": "food"
+        },
+        {
+          "id": "sweet-lunch",
+          "icon": "candy",
+          "tone": "sweet"
+        }
+      ]
+    }
+  ]
+}
