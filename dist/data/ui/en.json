@@ -25,9 +25,9 @@
     "otherMenus": "See other menus"
   },
   "picker": {
-    "pageTitle": "Menu guide",
-    "title": "Which menu would you like to see?",
-    "helper": "Choose a café. A few quick questions then help you find something on its menu.",
+    "pageTitle": "Coffee in Maastricht · MyMenu",
+    "title": "Find your next coffee in Maastricht",
+    "helper": "Choose a café and explore its menu. A few quick questions and tasting tips will help you decide what to order.",
     "notFound": "We couldn’t find that menu. Choose one below."
   },
   "guide": {

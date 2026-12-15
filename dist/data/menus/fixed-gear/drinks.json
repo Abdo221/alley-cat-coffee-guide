@@ -9,7 +9,7 @@
         "espresso"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "doppio",
@@ -20,7 +20,7 @@
         "espresso"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "americano",
@@ -31,7 +31,7 @@
         "espresso"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "lungo",
@@ -42,7 +42,7 @@
         "espresso"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "cappuccino",
@@ -119,7 +119,7 @@
         "filter"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "pour-over",
@@ -130,7 +130,7 @@
         "filter"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "flight",
@@ -141,7 +141,7 @@
         "filter"
       ],
       "notes": [],
-      "tone": "roast"
+      "tone": "nutty"
     },
     {
       "id": "fresh-leaf-tea",
@@ -151,7 +151,7 @@
         "not-coffee"
       ],
       "notes": [],
-      "tone": "leaf"
+      "tone": "tea"
     },
     {
       "id": "matcha",
@@ -161,7 +161,7 @@
         "not-coffee"
       ],
       "notes": [],
-      "tone": "leaf"
+      "tone": "tea"
     },
     {
       "id": "chai",
@@ -171,7 +171,7 @@
         "not-coffee"
       ],
       "notes": [],
-      "tone": "leaf"
+      "tone": "tea"
     },
     {
       "id": "hot-chocolate",
@@ -201,7 +201,7 @@
         "cold"
       ],
       "notes": [],
-      "tone": "cool"
+      "tone": "soft"
     },
     {
       "id": "homemade-lemonade",
@@ -211,7 +211,7 @@
         "cold"
       ],
       "notes": [],
-      "tone": "cool"
+      "tone": "soft"
     },
     {
       "id": "homemade-iced-tea",
@@ -221,7 +221,7 @@
         "cold"
       ],
       "notes": [],
-      "tone": "cool"
+      "tone": "soft"
     },
     {
       "id": "pre-ride-shake",
@@ -231,7 +231,7 @@
         "cold"
       ],
       "notes": [],
-      "tone": "cool"
+      "tone": "soft"
     },
     {
       "id": "post-ride-shake",
@@ -241,7 +241,7 @@
         "cold"
       ],
       "notes": [],
-      "tone": "cool"
+      "tone": "soft"
     },
     {
       "id": "cookies",
@@ -274,7 +274,7 @@
         "breakfast"
       ],
       "notes": [],
-      "tone": "food"
+      "tone": "milk"
     },
     {
       "id": "yoghurt-granola",
@@ -285,7 +285,7 @@
         "breakfast"
       ],
       "notes": [],
-      "tone": "food"
+      "tone": "milk"
     },
     {
       "id": "pita-hummus",
@@ -297,7 +297,7 @@
         "no-meat"
       ],
       "notes": [],
-      "tone": "leaf"
+      "tone": "tea"
     },
     {
       "id": "sandwich-tomato-cheese",
@@ -309,7 +309,7 @@
         "no-meat"
       ],
       "notes": [],
-      "tone": "leaf"
+      "tone": "tea"
     },
     {
       "id": "sandwich-hummus-veggies",
@@ -321,7 +321,7 @@
         "no-meat"
       ],
       "notes": [],
-      "tone": "leaf"
+      "tone": "tea"
     },
     {
       "id": "sandwich-serrano",
@@ -333,7 +333,7 @@
         "meat"
       ],
       "notes": [],
-      "tone": "food"
+      "tone": "milk"
     },
     {
       "id": "sandwich-sweet",

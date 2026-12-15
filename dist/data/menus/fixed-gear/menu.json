@@ -4,48 +4,6 @@
   ],
   "defaultLanguage": "en",
   "guideIcon": "cup",
-  "theme": {
-    "brand": {
-      "base": "#1d1d1b",
-      "tint": "#f2efe6",
-      "ink": "#1d1d1b",
-      "onBase": "#ffffff",
-      "onBaseSoft": "#cfcfc9",
-      "focus": "#c99a00"
-    },
-    "tones": {
-      "roast": {
-        "tint": "#efe4d8",
-        "ink": "#5c3a1e",
-        "strong": "#7a4a24"
-      },
-      "milk": {
-        "tint": "#f3ebdd",
-        "ink": "#6f5230",
-        "strong": "#7e5c36"
-      },
-      "leaf": {
-        "tint": "#e3edd9",
-        "ink": "#3f6326",
-        "strong": "#4e7a2e"
-      },
-      "cool": {
-        "tint": "#e1eef0",
-        "ink": "#25596a",
-        "strong": "#2f6e7e"
-      },
-      "food": {
-        "tint": "#fbe6d4",
-        "ink": "#8a3f12",
-        "strong": "#a34a14"
-      },
-      "sweet": {
-        "tint": "#ece3f5",
-        "ink": "#5a3e80",
-        "strong": "#6e4e99"
-      }
-    }
-  },
   "icons": {
     "fork": [
       "M7 3v7a2 2 0 0 0 4 0V3",

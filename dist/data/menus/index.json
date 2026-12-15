@@ -1,6 +1,16 @@
 {
   "menus": [
-    { "id": "alley-cat", "name": "Alley Cat", "place": "Maastricht" },
-    { "id": "fixed-gear", "name": "Fixed Gear", "place": "Maastricht" }
+    {
+      "id": "alley-cat",
+      "name": "Alley Cat",
+      "place": "Maastricht",
+      "description": "Filter coffee and tasting notes"
+    },
+    {
+      "id": "fixed-gear",
+      "name": "Fixed Gear",
+      "place": "Maastricht",
+      "description": "Coffee, pastries and lunch"
+    }
   ]
 }

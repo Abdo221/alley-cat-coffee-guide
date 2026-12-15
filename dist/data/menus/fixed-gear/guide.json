@@ -7,23 +7,23 @@
         {
           "id": "coffee",
           "icon": "cup",
-          "tone": "roast",
+          "tone": "nutty",
           "nextNodeId": "coffee"
         },
         {
           "id": "not-coffee",
           "icon": "leaf",
-          "tone": "leaf"
+          "tone": "tea"
         },
         {
           "id": "cold",
           "icon": "iced",
-          "tone": "cool"
+          "tone": "soft"
         },
         {
           "id": "food",
           "icon": "fork",
-          "tone": "food",
+          "tone": "milk",
           "nextNodeId": "food"
         }
       ]
@@ -34,7 +34,7 @@
         {
           "id": "espresso",
           "icon": "espresso-cup",
-          "tone": "roast"
+          "tone": "nutty"
         },
         {
           "id": "milk",
@@ -44,7 +44,7 @@
         {
           "id": "filter",
           "icon": "filter-cup",
-          "tone": "roast"
+          "tone": "nutty"
         }
       ]
     },
@@ -59,12 +59,12 @@
         {
           "id": "breakfast",
           "icon": "bowl",
-          "tone": "food"
+          "tone": "milk"
         },
         {
           "id": "lunch",
           "icon": "sandwich",
-          "tone": "food",
+          "tone": "milk",
           "nextNodeId": "lunch"
         }
       ]
@@ -75,12 +75,12 @@
         {
           "id": "no-meat",
           "icon": "leaf",
-          "tone": "leaf"
+          "tone": "tea"
         },
         {
           "id": "meat",
           "icon": "sandwich",
-          "tone": "food"
+          "tone": "milk"
         },
         {
           "id": "sweet-lunch",
